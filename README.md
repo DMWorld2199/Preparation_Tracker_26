@@ -31,4 +31,4 @@ For iPad: host the built `dist` folder with any static web host and open the URL
 Because this is local-first, browser storage is device/browser-specific. Use **Export backup** regularly. The backup contains your typed notes, progress, and uploaded files.
 
 ## Roadmap source
-https://github.com/DMWorld2199/Ultimate-AI-Engineer-Roadmap-2026
+https://preparation-tracker-26.vercel.app/
